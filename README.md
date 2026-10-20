@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Zengxiang Huang</h1>
-<h3 align="center">Embedded / Robot Software Engineer @ <a href="https://github.com/Roboparty">Roboparty</a></h3>
+<h3 align="center">Robotics Software Engineer @ <a href="https://github.com/Roboparty">Roboparty</a> · WAM</h3>
 
 <p align="center">
   <a href="https://github.com/huang030512?tab=followers">
@@ -14,10 +14,10 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 I'm currently working on **robot embedded control & motor SDK** at **Roboparty**
-- 🤖 I've contributed to the **RP1 Robot** project (embedded firmware / motor control)
-- 🌱 I'm currently exploring **ROS2 navigation, real-time control, and Linux driver development**
-- 💬 Ask me about **C/C++ on STM32, Linux userspace drivers, ROS2, and motor control**
+- 🔭 I'm currently working in the **WAM** team at **Roboparty**
+- 🤖 I've contributed to the **INTACT** project
+- 🌱 I'm currently exploring **ROS2, robot manipulation, and real-time control**
+- 💬 Ask me about **C/C++ on STM32, Linux drivers, ROS2, and embedded robotics**
 - 📫 Reach me at: **huang_030512@163.com**
 
 ---
@@ -47,7 +47,7 @@
 
 | Project | Description |
 |---|---|
-| **RP1 Robot** | Public-facing robot product — embedded control, motor SDK, sensor integration |
+| **INTACT** | Public robotics project under the Roboparty WAM team |
 
 > 💡 Only public projects are listed here. Internal repos are kept private per company policy.
 
@@ -88,19 +88,3 @@
 <p align="center">
   <i>Let's build robots together 🤖</i>
 </p>
-## Hi there 👋
-
-<!--
-**huang030512/huang030512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
