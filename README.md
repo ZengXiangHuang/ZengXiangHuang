@@ -1,90 +1,46 @@
-<h1 align="center">Hi 👋, I'm Zengxiang Huang</h1>
-<h3 align="center">Robotics Software Engineer @ <a href="https://github.com/Roboparty">Roboparty</a> · WAM</h3>
-
+<h1 align="center">Zengxiang Huang (黄增祥)</h1>
 <p align="center">
-  <a href="https://github.com/huang030512?tab=followers">
-    <img src="https://img.shields.io/github/followers/huang030512?label=Followers&style=social" alt="Followers"/>
+  <b>M.Sc. in AI &amp; Robotics @ CUHK-Shenzhen</b> · <b>Embodied AI Research Intern @ <a href="https://github.com/Roboparty">RoboParty Lab</a></b> · B.Eng. @ Xi'an Jiaotong University
+</p>
+<p align="center">
+  <a href="https://zengxianghuang.github.io">
+    <img src="https://img.shields.io/badge/Academic_Homepage-zengxianghuang.github.io-0D9488?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"/>
   </a>
-  <a href="https://github.com/huang030512">
-    <img src="https://img.shields.io/github/stars/huang030512?label=Stars&style=social" alt="Stars"/>
-  </a>
-</p>
-
----
-
-### 👨‍💻 About Me
-
-- 🔭 I'm currently working in the **WAM** team at **Roboparty**
-- 🤖 I've contributed to the **INTACT** project
-- 🌱 I'm currently exploring **ROS2, robot manipulation, and real-time control**
-- 💬 Ask me about **C/C++ on STM32, Linux drivers, ROS2, and embedded robotics**
-- 📫 Reach me at: **huang_030512@163.com**
-
----
-
-### 🛠️ Tech Stack
-
-#### Languages
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat&logo=gnubash&logoColor=white)
-
-#### Embedded & Robotics
-![STM32](https://img.shields.io/badge/STM32-03233B?style=flat&logo=stmicroelectronics&logoColor=white)
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=flat&logo=ros&logoColor=white)
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-0033A0?style=flat&logo=freertos&logoColor=white)
-
-#### Platforms & Tools
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
----
-
-### 🚀 Projects I've Contributed To
-
-| Project | Description |
-|---|---|
-| **INTACT** | Public robotics project under the Roboparty WAM team |
-
-> 💡 Only public projects are listed here. Internal repos are kept private per company policy.
-
----
-
-### 🏢 Organization
-
-- 🔗 **Roboparty GitHub Org**: [https://github.com/Roboparty](https://github.com/Roboparty)
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=huang030512&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huang030512&layout=compact&theme=default&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=huang030512&theme=default&hide_border=true" alt="GitHub Streak"/>
-</p>
-
----
-
-### 📫 Connect With Me
-
-<p align="center">
   <a href="mailto:huang_030512@163.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/huang030512">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/Email-huang__030512%40163.com-2563EB?style=flat-square&logo=maildotru&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 ---
 
-<p align="center">
-  <i>Let's build robots together 🤖</i>
+### Research Focus
+
+- **Real-to-Sim-to-Real Calibration & Domain Randomization**: Joint kinematic–camera–controller MAP calibration, hierarchical `SE(3)` Godambe uncertainty quantification, and posterior-projected tuning-free DR (`SAEP`).
+- **Lightweight Search-Free World Models**: Compact `18M` goal-free residual world-model policies (`INTACT-zero`), stop-gradient decoupling, `TC-SIGReg + SADL` anti-collapse regularization, and offline representation probing.
+- **Bimanual & Whole-Home Humanoid Manipulation**: Teleop-free whole-body trajectory synthesis (`SONIC / Kimodo`, `6D ILC`, `OVRTX`) and 50 Hz closed-loop VLA evaluation.
+
+---
+
+### Selected Open-Source Systems & Publications
+
+| System / Paper | Venue & Role | Stars | Links |
+| :--- | :--- | :---: | :--- |
+| **RoboRAS**: Unified Calibration & Domain Randomization for Zero-Shot Sim-to-Real | *RSS 2027* sub. · **Co-First & Project Leader** | ![RoboRAS stars](https://img.shields.io/github/stars/Roboparty/RoboRAS?style=flat-square&label=stars&color=0D9488) | [Paper](https://arxiv.org/abs/2612.12589) · [Project](https://roboparty.github.io/RoboRAS) · [Code](https://github.com/Roboparty/RoboRAS) |
+| **INTACT / INTACT-zero**: Search-Free World Models (`18M`, LIBERO `94.95%`) | *ICRA 2027* sub. · **Co-Author & INTACT-zero Dev** | ![INTACT stars](https://img.shields.io/github/stars/Roboparty/INTACT-JEPA?style=flat-square&label=stars&color=2563EB) | [Paper](https://arxiv.org/abs/2607.26056) · [Project](https://roboparty.github.io/INTACT-Zero/) · [Code](https://github.com/Roboparty/INTACT-JEPA) |
+| **RoboHome**: Whole-Home Simulation Scene & Data Generation (`2,348` Homes) | *CVPR 2027* sub. · **Co-Author** | ![RoboHome stars](https://img.shields.io/github/stars/Roboparty/RoboHome?style=flat-square&label=stars&color=D97706) | [Paper](https://arxiv.org/abs/2611.37700) · [Project](https://roboparty.github.io/RoboHome) · [Code](https://github.com/Roboparty/RoboHome) |
+| **HomeParty Benchmark**: Whole-Home Humanoid Data Gen & 400-Ep VLA Eval | Teleop-Free Pipeline & 50 Hz Eval | — | [Website](https://homeparty-benchmark.com) |
+
+---
+
+### Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+  <img src="https://img.shields.io/badge/Isaac_Sim-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Isaac Sim"/>
+  <img src="https://img.shields.io/badge/MuJoCo-1E293B?style=flat-square" alt="MuJoCo"/>
+  <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++"/>
+  <img src="https://img.shields.io/badge/STM32-03233B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"/>
+  <img src="https://img.shields.io/badge/CANopen-0F766E?style=flat-square" alt="CANopen"/>
 </p>
